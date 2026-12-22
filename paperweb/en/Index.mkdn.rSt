@@ -1,11 +1,11 @@
 ---
-name: auraxlsl paper and its ecosystem
-docs: #https://fasth.ml/index.html#index.md
-pages: #https://fastapi.com
+name: aura.paperweb paper and its ecosystem
+docs: https://fasth.ml/index.md#fasthtml-skill
+pages: https://fastapi.com
 projectstructure:  
 synthetic: 
 extension: 
-tags: #https://fastai1.core.ai
+tags: https://fastai1.core.ai
 notebookxlsl:
 quantum:
 model: 
@@ -17,7 +17,7 @@ audioclassification:
 biology:
 agent: 
 prettyname:
-paperweb: #index.md/index.html
+paperweb: syetem/index.html/xlsl.md
 quantumpaper:
 imagecategories: 
 taskcategories: 
@@ -27,16 +27,16 @@ QuantumIDE:
 Interactive: drag and drop
 quantum_circuit: 
 simulator_with_GPU: 
-accelerated_backend: #src/page.web4.py/index.html#index.md :paperweb_website: 
-#.. https://fastht.ml:
-fasthtml: name the webasite #https://aura.paperweb
+accelerated_backend: #src/page.web4.py/index.html#install.md :paperweb_website: 
+.. https://fastht.ml:
+fasthtml: name the webasite https://aura.paperweb
 aurapaperweb: 
 .. projectstructure: 
 :extension: 
 .. tags: 
 notebookxlsl: 
 quantum: 
-.. models: #@lmlmmodels
+.. models: #@lmlmodels #@lmlm #@models1 #@lamis #@neuromind
 sentence: 
 .. similarity:
 .. text-generation: 
@@ -125,9 +125,10 @@ git clone <[repo-url](https://github.com/Web4application/Aura_Full_Project.xlsl.
 cd AuraQuantumIDE
 pip install -r requirements.txt
 uvicorn api.main:app --reload
-https://github.com/Web4application/Aura_Full_Project.xlsl.git
+https://github.com/auraecosystem/Aura_Full_Project.xlsl.git
 ```
-```code
+
+```command
 auraxlslproject
     ├── :data:
     │    └── :Aura.xlsl:              .. your data hub: 
@@ -157,7 +158,7 @@ auraxlslproject
 # Structure:
   •	Reserved sheets: Pure_Mathematics, Further_Mathematics, Applied_Physics, Reasoning_Logic, Simulation_Problems, Teleportation_Simulation.
     
-    :Tabular format with rows:
+  :Tabular format with rows:
     
 | entities | columns | attributes.
 
@@ -168,7 +169,7 @@ auraxlslproject
 
   .. extensions:
 
-    :![aura_diagram.png](https://huggingface.co/datasets/Seriki/Aura.Xlsl/raw/main/assets/aura_diadram.html)
+ :![aura_diagram.png](https://huggingface.co/datasets/Seriki/Aura.Xlsl/raw/main/assets/aura_diadram.html)
 
 2. :.xqsl: -> Quantum Spreadsheet Language
 
@@ -183,9 +184,10 @@ auraxlslproject
 	•	Teleportation experiment modeling.
 ⸻
 
-    .xsim: -> Simulation Spreadsheet
+  .xsim: -> Simulation Spreadsheet
 
 # Purpose
+
     Dedicated container for applied simulations across physics, math, and multi-disciplinary problems.
     :Structure: -> | Simulation_ID | Input_Data | Governing_Equations | Solver_Method | Output_Parameters | Error_Margin | Notes |
     :Use-Cases:
@@ -194,7 +196,7 @@ auraxlslproject
 	•	Linking spreadsheet experiments to computational solvers (Python, MATLAB).
 ⸻
 
-4.     .xrls: Reasoning Layer Spreadsheet
+4.  .xrls: Reasoning Layer Spreadsheet
 
 # Purpose
     Encodes logical reasoning in structured tabular form, bridging raw data and inference.
@@ -206,7 +208,7 @@ auraxlslproject
 	-	Embedding deductive reasoning into simulations.
 ⸻
 
-5.     .xai: .. AI: Enhanced Spreadsheet
+5.  .xai: .. AI: Enhanced Spreadsheet
 
  # Purpose
     Hybrid format combining data + AI context memory inside a single file.- Structure
@@ -262,9 +264,9 @@ auraxlslproject
 
 					 ⸻
 
-     # Economics_Records
-  
-	•	Records costs of interventions, treatments, or experiments.
+     # Economics_Records	 
+
+•	Records costs of interventions, treatments, or experiments.
 	•	Can calculate cost-benefit analyses or ROI for clinical trials, lifespan interventions, or quantum computing experiments.
 	•	Includes metrics like budget, actual expenditure, projected savings, and economic feasibility.
 
@@ -279,26 +281,30 @@ auraxlslproject
 					 ⸻
  	
  #  Visualization_Config_
+  
+  •	Contains preferred chart types, axis mappings, thresholds, and color schemes.
+-	  •	Supports automated plotting in Python, ensuring consistency in presentation and reporting.
+-	  •	Useful for dashboards or publication-ready figures generated from data in other sheets.
  
- •	Contains preferred chart types, axis mappings, thresholds, and color schemes.
--	•	Supports automated plotting in Python, ensuring consistency in presentation and reporting.
--	•	Useful for dashboards or publication-ready figures generated from data in other sheets.
- 
-					 ⸻
- # lCollaboration_Log
+					 
+ # Collaboration_Log
 
--	•	Tracks team members, contributions, timestamps, and changes to data or models.
+
+    -	•	Tracks team members, contributions, timestamps, and changes to data or models.
 	•	Can include versioning information for sheets and pipelines.
 	•	Supports multi-researcher projects, making it easier to manage tasks and credit work.
- 6.  Deployment_confog
-	•	Contains configuration details for serving AI models, quantum simulations, or hybrid workflows.
-	•	Includes endpoints, API keys, server details, runtime environment settings, and deployment notes.
-	•	Allows seamless transition from experimentation to production-ready workflows.
+ 6.
+	 # Deployment_confog
+
+	   •	Contains configuration details for serving AI models, quantum simulations, or hybrid workflows.
+    	•	Includes endpoints, API keys, server details, runtime environment settings, and deployment notes.
+    	•	Allows seamless transition from experimentation to production-ready workflows.
 ## expansion: 
 
 					 ⸻
  # notebooksxlsl
-    1.	| Ethics_Notes | -  privacy, -  bias | - fairness | - consent | - logs | - Economics - -spreadsheet | – intervention | costs - resource | allocation - | - ROI calculations |
+
+ 1.	| Ethics_Notes | -  privacy, -  bias | - fairness | - consent | - logs | - Economics - -spreadsheet | – intervention | costs - resource | allocation - | - ROI calculations |
     6.	| Simulation_Scenarios | – “what-if” experiments for diet, drugs, stress, or environmental factors.
     7.	| Visualization_Config | – chart types, axes, thresholds, color schemes for automated plotting.
     8.	|Collaboration_Log | – contributors, changes, timestamps, versioning.
@@ -306,7 +312,8 @@ auraxlslproject
 
 					 ⸻
 # Ai_quantum_workflows
-    | Advanced_Mathematics → | tensors, eigenvalues, PDEs, applied formulas. |
+
+   |  Advanced_Mathematics → | tensors, eigenvalues, PDEs, applied formulas. |
     | Physics_Experiments → | parameters for mechanics, thermodynamics, electromagnetism, quantum circuits. |
     | Reasoning_Problems → | logic puzzles, hypotheses, formal deductions, experimental design.| 
     | Genomics_Deep → full gene sequences, variant analysis, epigenetic factors. |
@@ -333,9 +340,10 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 
 					 ⸻
            
-# Project_Structure
-				 .. xlsl:
-         .. conda-build:
+.. Project_Structure:
+
+ .. xlsl:
+:conda-build:
     :auraxlslproject:
     -  ├── .data/
     │    └── .Auraxlsl           # fully expanded workbook with 25+ sheets -  ├── .src/
@@ -355,10 +363,11 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 •	Loads and saves Aura.xlsl while internally using .xlsx compatibility.
  Contains all previously created
  
-    .. spreadsheets: 
+ .. spreadsheets: 
 
 :Overview:
-..					 | Data | AI Input | Quantum Input | Results |
+
+ | Data | AI Input | Quantum Input | Results |
 	
 | LifespanData | AI Modeling, Quantum_Optimization, Environment Factors, Clinical Trials, Genomic |
    
@@ -367,16 +376,16 @@ You typed Aura.xlsl. Likely you meant Aura.xlsx (Excel workbook).
 |Pure Mathematics|
     | Further Mathematics | Applied Physics |
 	
-| Reasoning Logic | Simulation Problems |
+| Reasoning Logic |Simulation Problems |
    
-| Ethics Notes|
-	| Economics| Simulation Scenarios |
+|| Ethics Notes||
+
+| Economics| Simulation Scenarios |
   
 :VisualizationbConfig:
 							 ..Collaboration_Log:
 
 :Deployment::
- 
  
  Supports AI pipelines, quantum simulations, and
 lifespan analytics. Modular, ready for expansion and collaboration. 
